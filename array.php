@@ -10,3 +10,4 @@ foreach ($nilaiSiswa as $nilai) {
 }
 
 echo "Daftar nilai siswa yang lulus: " . implode(',', $nilaiLulus) . "<br><br>";
+
